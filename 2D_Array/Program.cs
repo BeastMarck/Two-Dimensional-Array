@@ -11,24 +11,32 @@ namespace _2D_Array
     {
         static void Main(string[] args)
         {
+            //2D array for elements
             string[,] elements = new string[3, 3]
             {
                 {"Iron    ", "Copper  ", "Aluminum"},
                 {"Hydrogen  " , "Oxygen    ", "Nitrogen  "},
-                {"Boron    " ,"Silicon  ", "Germanium"}
+                {"Boron     " ,"Silicon   ", "Germanium "}
             };
 
-            Console.WriteLine("Examples of the Types of Elements");
-            Console.WriteLine("|Metals  |Non-Metals|Metalloids");
-            Console.WriteLine("|_____________________________");
+            //Display Start
+            Console.WriteLine("*Examples of the Types of Elements*");
+            Console.WriteLine("          |Metals  |Non-Metals|Metalloids|");
+            Console.WriteLine("__________|________|__________|__________|");
+            //Looping Structure
             for (int r = 0; r < 3; r++)
             {
+                //For Visual Presentation
+                r++;
+                Console.Write($"Element  {r}");
+                r--;
+                //Inner Loop
                 for (int c = 0; c < 3; c++)
                 {
                     Console.Write("|"+elements[c, r]);
                     
                 }
-                Console.WriteLine("");
+                Console.WriteLine("|");
             }
             Console.ReadKey();
         }
