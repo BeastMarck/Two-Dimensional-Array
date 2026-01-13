@@ -18,9 +18,9 @@ namespace _2D_Array
                 {"Boron    " ,"Silicon  ", "Germanium"}
             };
 
-            Console.WriteLine("Examples of the types of elements");
-            Console.WriteLine("|Metals  |Non-Metals| Metalloids");
-            Console.WriteLine("______________");
+            Console.WriteLine("Examples of the Types of Elements");
+            Console.WriteLine("|Metals  |Non-Metals|Metalloids");
+            Console.WriteLine("|_____________________________");
             for (int r = 0; r < 3; r++)
             {
                 for (int c = 0; c < 3; c++)
@@ -30,15 +30,6 @@ namespace _2D_Array
                 }
                 Console.WriteLine("");
             }
-
-
-
-
-
-
-
-
-
             Console.ReadKey();
         }
     }
